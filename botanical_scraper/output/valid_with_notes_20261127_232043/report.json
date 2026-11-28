@@ -1,0 +1,32 @@
+{
+  "source": "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-植物园_老年-1795791718929",
+  "exported_at": "2026-11-27T23:20:43",
+  "口径": "笔记主题（正文）与评论同等作为数据；评论仍须真的讲到老年群体或适老服务，纯寒暄与误匹配剔除",
+  "batch2": {
+    "input_rows": 2451,
+    "blank_removed": 29,
+    "duplicate_removed": 0,
+    "spam_removed": 1,
+    "clean_rows": 2421,
+    "note_theme_rows": 15,
+    "comment_rows": 23,
+    "total_valid": 38
+  },
+  "merged": {
+    "previous_valid": 2976,
+    "new_valid_added": 38,
+    "total_valid": 3014
+  },
+  "files": {
+    "merged_valid_all.csv": "3014 条，合并全部有效数据，五字段",
+    "batch2_valid.csv": "38 条，本批有效（笔记主题15＋评论23）",
+    "batch2_valid_audit.csv": "含行类型（笔记主题/评论）、保留理由、笔记ID"
+  },
+  "caveats": [
+    "评论正文与笔记正文、原文件均一字未改。",
+    "日期按原值规范化保留，未因日期异常排除记录。",
+    "园区归属未明示者标记“待核实”，仍保留。",
+    "笔记主题行的content为“标题＋正文”，url为笔记链接，非单条评论永久链接。",
+    "未导出作者昵称与分享令牌。"
+  ]
+}

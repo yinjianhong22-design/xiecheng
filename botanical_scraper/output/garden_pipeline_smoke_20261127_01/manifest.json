@@ -1,0 +1,7 @@
+{
+  "inventory": "D:\\coding\\test 12\\botanical_scraper\\output\\user_garden_inventory_20261127.tsv",
+  "sha256": "5719f5956a3084a38da51a888c9aa5dcd6753c6b8233e5ffcfb3e039245c5cb4",
+  "baselines": [
+    "D:\\coding\\test 12\\botanical_scraper\\output\\ctrip_shards_20261126_01\\resume_priority_20261126_01\\comments.csv"
+  ]
+}

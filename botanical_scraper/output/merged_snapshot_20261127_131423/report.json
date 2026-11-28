@@ -1,0 +1,54 @@
+{
+  "snapshot_at": "2026-11-27T13:14:23",
+  "scope": "此前携程累计基线+上海采集已落盘快照+本次用户提供的9篇小红书笔记评论；未纳入更早两份小红书导出",
+  "snapshot_not_final": true,
+  "counts": {
+    "raw_total": 25787,
+    "keyword_candidates": 2867,
+    "raw_by_platform": {
+      "ctrip": 24321,
+      "xiaohongshu": 1466
+    },
+    "candidates_by_platform": {
+      "ctrip": 2825,
+      "xiaohongshu": 42
+    },
+    "ctrip_new_since_23029_baseline": 1292,
+    "xhs_input_rows": 1829,
+    "xhs_blank_rows_excluded": 22,
+    "xhs_duplicate_ids_excluded": 0,
+    "xhs_same_garden_text_duplicates_excluded": 341,
+    "xhs_keyword_candidates_before_text_dedup": 42,
+    "xhs_priority_content_reviewed": 16,
+    "xhs_dates_before_note_nonblank": 508,
+    "keyword_gap_to_3000": 133
+  },
+  "source_snapshots": {
+    "D:\\coding\\test 12\\botanical_scraper\\output\\garden_pipeline_20261127_01\\comments.csv": {
+      "sha256": "1b2ebb053feac33a99a3c2f2961d3752ae5abb08f19084e7ececff21b39d56c0",
+      "bytes": 5873936
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\shanghai_direct_20261127_01\\comments.csv": {
+      "sha256": "e2dd1fd599aa8ec58407bce9d2f0150fc288c5f00cab1880dc78490035b879d5",
+      "bytes": 6224941
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\笔记.csv": {
+      "sha256": "e8c54340f1ffa5bdd29e5198e6699645d6b581ba0499cc176da2eac947b2b59a",
+      "bytes": 10973
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\评论.csv": {
+      "sha256": "92046f19c9724c4303557dca962a1b7738f78f4f6bde658cafcdd070553d2742",
+      "bytes": 364456
+    }
+  },
+  "notes": [
+    "关键词候选不是已审核最终有效数据；携程尚未逐条审核。",
+    "小红书优先16条仅确认内容相关，未确认真实体验或商业独立性。",
+    "小红书园区归属依据笔记标题和正文，不是逐条评论自述。",
+    "日期原值仅规范化为YYYY-MM-DD；早于笔记日期的记录另列异常，不用于时间分析直至核实。",
+    "按平台、园区名称、完整正文去重；不同评论ID的相同正文可能被折叠。",
+    "仅导出五字段，不导出作者、分享令牌；url为笔记链接，不是单条评论永久链接。",
+    "上海任务仍运行，之后新增不会自动写入本快照。",
+    "合并文件已含旧基线，不可与旧文件直接相加。"
+  ]
+}

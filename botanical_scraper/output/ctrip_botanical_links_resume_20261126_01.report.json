@@ -1,0 +1,209 @@
+{
+  "started_at": "2026-11-26 00:09:00",
+  "status": "stopped",
+  "requests": 64,
+  "cities": {
+    "承德": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "沧州": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "廊坊": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "衡水": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 2,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "太原": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 2,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "大同": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "阳泉": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "长治": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 3,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "晋城": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "朔州": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "晋中": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "运城": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 3,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "忻州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "临汾": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "吕梁": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "呼和浩特": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 3,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "包头": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 3,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "乌海": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "赤峰": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 3,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "通辽": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "鄂尔多斯": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 2,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "呼伦贝尔": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "巴彦淖尔": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "乌兰察布": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "兴安盟": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "锡林郭勒盟": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 1,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "阿拉善盟": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "沈阳": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 2,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "大连": {
+      "status": "no_results_or_layout_changed",
+      "pages": 1,
+      "candidates": 0,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "鞍山": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "抚顺": {
+      "status": "no_results_or_layout_changed",
+      "pages": 1,
+      "candidates": 0,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "本溪": {
+      "status": "no_results_or_layout_changed",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "未发现结果卡片，不代表该城市没有植物园"
+    },
+    "丹东": {
+      "status": "http_error",
+      "pages": 1,
+      "candidates": 2,
+      "reason": "搜索页 HTTP 400，停止本次运行"
+    }
+  },
+  "note": "仅搜索候选；移动版转桌面地址未验证，不能直接视作正确园区或可抓取评论。",
+  "finished_at": "2026-11-26 00:23:13",
+  "observed_city_url_pairs": 35,
+  "total_saved": 59
+}

@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-11-25 22:44:20",
+  "status": "finished",
+  "requests": 2,
+  "cities": {
+    "杭州": {
+      "status": "candidates_found",
+      "pages": 1,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "武汉": {
+      "status": "candidates_found",
+      "pages": 1,
+      "candidates": 1,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    }
+  },
+  "note": "仅搜索候选；移动版转桌面地址未验证，不能直接视作正确园区或可抓取评论。",
+  "finished_at": "2026-11-25 22:44:37",
+  "observed_city_url_pairs": 2,
+  "total_saved": 2
+}

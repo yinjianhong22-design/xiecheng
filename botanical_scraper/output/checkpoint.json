@@ -1,0 +1,40 @@
+{
+  "baidu_map": {
+    "last_page": 1,
+    "collected": 0,
+    "done": true
+  },
+  "amap": {
+    "date": "2026-11-25",
+    "daily_count": 0,
+    "collected": 0,
+    "status": "robots_denied",
+    "reason": "robots.txt 不允许采集此页面，已停止"
+  },
+  "ctrip": {
+    "date": "2026-11-26",
+    "daily_count": 2000,
+    "status": "running",
+    "reason": "达到本次采集上限"
+  },
+  "ctrip:25434": {
+    "date": "2026-11-26",
+    "city": "杭州",
+    "spot_id": "25434",
+    "spot_name": "杭州植物园",
+    "url": "https://you.ctrip.com/sight/hangzhou14/25434.html",
+    "collected": 839,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:50963": {
+    "date": "2026-11-26",
+    "city": "武汉",
+    "spot_id": "50963",
+    "spot_name": "武汉植物园",
+    "url": "https://you.ctrip.com/sight/wuhan145/50963.html",
+    "collected": 1161,
+    "status": "max_reached",
+    "reason": "达到本次采集上限"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "baseline": "D:\\coding\\test 12\\botanical_scraper\\output\\garden_pipeline_20261127_01\\comments.csv",
+  "baseline_count": 23029,
+  "baseline_keyword_count": 2729,
+  "targets": [
+    {
+      "spot_id": "107383",
+      "name": "上海辰山植物园",
+      "url": "https://you.ctrip.com/sight/shanghai2/107383.html"
+    },
+    {
+      "spot_id": "148886229",
+      "name": "上海温室花园",
+      "url": "https://you.ctrip.com/sight/shanghai2/148886229.html"
+    }
+  ]
+}

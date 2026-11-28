@@ -1,0 +1,368 @@
+{
+  "ctrip": {
+    "date": "2026-11-26",
+    "daily_count": 1801,
+    "status": "running",
+    "reason": "已保存当前批次；重跑重新加载并按平台、景区、正文去重"
+  },
+  "ctrip:1731939": {
+    "date": "2026-11-26",
+    "city": "平顶山",
+    "spot_id": "1731939",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/benxi463/1731939.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:2674368": {
+    "date": "2026-11-26",
+    "city": "新乡",
+    "spot_id": "2674368",
+    "spot_name": "新乡市植物园",
+    "url": "https://you.ctrip.com/sight/xinxiang474/2674368.html",
+    "collected": 1,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:4577424": {
+    "date": "2026-11-26",
+    "city": "濮阳",
+    "spot_id": "4577424",
+    "spot_name": "濮阳市植物园",
+    "url": "https://you.ctrip.com/sight/puyang581/4577424.html",
+    "collected": 2,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:145278731": {
+    "date": "2026-11-26",
+    "city": "南阳",
+    "spot_id": "145278731",
+    "spot_name": "三友植物园",
+    "url": "https://you.ctrip.com/sight/nanyang591/145278731.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:144560797": {
+    "date": "2026-11-26",
+    "city": "商丘",
+    "spot_id": "144560797",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/shangqiu849/144560797.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:150382555": {
+    "date": "2026-11-26",
+    "city": "信阳",
+    "spot_id": "150382555",
+    "spot_name": "信百川多肉植物园",
+    "url": "https://you.ctrip.com/sight/xinyang448/150382555.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:130368106": {
+    "date": "2026-11-26",
+    "city": "周口",
+    "spot_id": "130368106",
+    "spot_name": "周口植物园",
+    "url": "https://you.ctrip.com/sight/zhoukou709/130368106.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:145329390": {
+    "date": "2026-11-26",
+    "city": "驻马店",
+    "spot_id": "145329390",
+    "spot_name": "肉多多植物园",
+    "url": "https://you.ctrip.com/sight/zhumadian642/145329390.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:1714459": {
+    "date": "2026-11-26",
+    "city": "十堰",
+    "spot_id": "1714459",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/shiyan464/1714459.html",
+    "collected": 0,
+    "status": "robots_unavailable",
+    "reason": "无法读取 robots.txt，停止自动采集；请确认平台规则"
+  },
+  "ctrip:131896730": {
+    "date": "2026-11-26",
+    "city": "宜昌",
+    "spot_id": "131896730",
+    "spot_name": "中国野生植物保护协会三峡药用植物园",
+    "url": "https://you.ctrip.com/sight/yichang313/131896730.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:129751322": {
+    "date": "2026-11-26",
+    "city": "宜昌",
+    "spot_id": "129751322",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/yuanan2713/129751322.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:2614892": {
+    "date": "2026-11-26",
+    "city": "襄阳",
+    "spot_id": "2614892",
+    "spot_name": "襄阳永洁植物园",
+    "url": "https://you.ctrip.com/sight/xiangyang414/2614892.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:4591571": {
+    "date": "2026-11-26",
+    "city": "荆门",
+    "spot_id": "4591571",
+    "spot_name": "南国花苑植物园",
+    "url": "https://you.ctrip.com/sight/jingmen634/4591571.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:4610056": {
+    "date": "2026-11-26",
+    "city": "荆州",
+    "spot_id": "4610056",
+    "spot_name": "湖北中医药高等专科学校中药植物园",
+    "url": "https://you.ctrip.com/sight/jingzhou413/4610056.html",
+    "collected": 1,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:119615": {
+    "date": "2026-11-26",
+    "city": "长沙",
+    "spot_id": "119615",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/changsha148/119615.html",
+    "collected": 0,
+    "status": "robots_unavailable",
+    "reason": "无法读取 robots.txt，停止自动采集；请确认平台规则"
+  },
+  "ctrip:4665106": {
+    "date": "2026-11-26",
+    "city": "长沙",
+    "spot_id": "4665106",
+    "spot_name": "顺天生态植物园",
+    "url": "https://you.ctrip.com/sight/changsha148/4665106.html",
+    "collected": 1,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:145142200": {
+    "date": "2026-11-26",
+    "city": "衡阳",
+    "spot_id": "145142200",
+    "spot_name": "金龙植物园",
+    "url": "https://you.ctrip.com/sight/hengyang864/145142200.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:145399356": {
+    "date": "2026-11-26",
+    "city": "常德",
+    "spot_id": "145399356",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/changde417/145399356.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:145671304": {
+    "date": "2026-11-26",
+    "city": "郴州",
+    "spot_id": "145671304",
+    "spot_name": "科普植物园林区",
+    "url": "https://you.ctrip.com/sight/chenzhou336/145671304.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:4554040": {
+    "date": "2026-11-26",
+    "city": "永州",
+    "spot_id": "4554040",
+    "spot_name": "永州冷水滩森林植物园",
+    "url": "https://you.ctrip.com/sight/yongzhou869/4554040.html",
+    "collected": 2,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:145603051": {
+    "date": "2026-11-26",
+    "city": "永州",
+    "spot_id": "145603051",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/jiangyong2831/145603051.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:145236098": {
+    "date": "2026-11-26",
+    "city": "广州",
+    "spot_id": "145236098",
+    "spot_name": "云溪植物园",
+    "url": "https://you.ctrip.com/sight/guangzhou152/145236098.html",
+    "collected": 89,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:149609750": {
+    "date": "2026-11-26",
+    "city": "广州",
+    "spot_id": "149609750",
+    "spot_name": "云萝植物园",
+    "url": "https://you.ctrip.com/sight/guangzhou152/149609750.html",
+    "collected": 129,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:145222885": {
+    "date": "2026-11-26",
+    "city": "深圳",
+    "spot_id": "145222885",
+    "spot_name": "植物园或杨桥",
+    "url": "https://you.ctrip.com/sight/shenzhen26/145222885.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:4617499": {
+    "date": "2026-11-26",
+    "city": "珠海",
+    "spot_id": "4617499",
+    "spot_name": "珠海沙漠植物园",
+    "url": "https://you.ctrip.com/sight/zhuhai27/4617499.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:150377568": {
+    "date": "2026-11-26",
+    "city": "江门",
+    "spot_id": "150377568",
+    "spot_name": "江门花海植物园",
+    "url": "https://you.ctrip.com/sight/kaiping525/150377568.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:1832457": {
+    "date": "2026-11-26",
+    "city": "茂名",
+    "spot_id": "1832457",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/maoming615/1832457.html",
+    "collected": 0,
+    "status": "robots_unavailable",
+    "reason": "无法读取 robots.txt，停止自动采集；请确认平台规则"
+  },
+  "ctrip:145215090": {
+    "date": "2026-11-26",
+    "city": "惠州",
+    "spot_id": "145215090",
+    "spot_name": "棕榈植物园",
+    "url": "https://you.ctrip.com/sight/huizhou213/145215090.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:145467665": {
+    "date": "2026-11-26",
+    "city": "中山",
+    "spot_id": "145467665",
+    "spot_name": "南京中山植物园科普馆",
+    "url": "https://you.ctrip.com/sight/nanjing9/145467665.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:144210008": {
+    "date": "2026-11-26",
+    "city": "中山",
+    "spot_id": "144210008",
+    "spot_name": "南京中山植物园盲人植物园",
+    "url": "https://you.ctrip.com/sight/nanjing9/144210008.html",
+    "collected": 0,
+    "status": "no_content",
+    "reason": "未定位到公开评论正文；请确认目标详情页及 config.py 正文选择器"
+  },
+  "ctrip:4553429": {
+    "date": "2026-11-26",
+    "city": "云浮",
+    "spot_id": "4553429",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/yunfu836/4553429.html",
+    "collected": 0,
+    "status": "robots_unavailable",
+    "reason": "无法读取 robots.txt，停止自动采集；请确认平台规则"
+  },
+  "ctrip:8809": {
+    "date": "2026-11-26",
+    "city": "南宁",
+    "spot_id": "8809",
+    "spot_name": "广西药用植物园",
+    "url": "https://you.ctrip.com/sight/nanning166/8809.html",
+    "collected": 104,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:1835527": {
+    "date": "2026-11-26",
+    "city": "桂林",
+    "spot_id": "1835527",
+    "spot_name": "中国科学院桂林植物园",
+    "url": "https://you.ctrip.com/sight/guilin28/1835527.html",
+    "collected": 14,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:5068481": {
+    "date": "2026-11-26",
+    "city": "桂林",
+    "spot_id": "5068481",
+    "spot_name": "",
+    "url": "https://you.ctrip.com/sight/guilin28/5068481.html",
+    "collected": 0,
+    "status": "wrong_spot",
+    "reason": "详情页植物园名称或城市未匹配，已停止"
+  },
+  "ctrip:4571062": {
+    "date": "2026-11-26",
+    "city": "北海",
+    "spot_id": "4571062",
+    "spot_name": "北海市植物园",
+    "url": "https://you.ctrip.com/sight/beihai140/4571062.html",
+    "collected": 7,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:3180": {
+    "date": "2026-11-26",
+    "city": "海口",
+    "spot_id": "3180",
+    "spot_name": "海南热带野生动植物园",
+    "url": "https://you.ctrip.com/sight/haikou37/3180.html",
+    "collected": 1451,
+    "status": "running",
+    "reason": "已保存当前批次；重跑重新加载并按平台、景区、正文去重"
+  }
+}

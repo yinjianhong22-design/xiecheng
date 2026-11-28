@@ -1,0 +1,406 @@
+{
+  "sources": [
+    {
+      "checkpoint": "D:\\coding\\test 12\\botanical_scraper\\output\\ctrip_shards_20261126_01\\shard_01\\comments.checkpoint.json",
+      "modified": 1795696482.7511413
+    },
+    {
+      "checkpoint": "D:\\coding\\test 12\\botanical_scraper\\output\\ctrip_shards_20261126_01\\shard_02\\comments.checkpoint.json",
+      "modified": 1795687951.0519962
+    },
+    {
+      "checkpoint": "D:\\coding\\test 12\\botanical_scraper\\output\\ctrip_shards_20261126_01\\pending_20261126_01\\comments.checkpoint.json",
+      "modified": 1795700507.0491672
+    }
+  ],
+  "baseline_raw": 16671,
+  "baseline_matches": 2005,
+  "queue_count": 77,
+  "queue": [
+    {
+      "city": "勐腊",
+      "id": "3008",
+      "previous_status": "robots_unavailable"
+    },
+    {
+      "city": "广州",
+      "id": "6794",
+      "previous_status": "running"
+    },
+    {
+      "city": "洛阳",
+      "id": "1409396",
+      "previous_status": "running"
+    },
+    {
+      "city": "海口",
+      "id": "3180",
+      "previous_status": "running"
+    },
+    {
+      "city": "临沂",
+      "id": "125363",
+      "previous_status": "running"
+    },
+    {
+      "city": "三亚",
+      "id": "145633394",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "儋州",
+      "id": "1830237",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "45793",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "145651488",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "4658022",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "成都",
+      "id": "4340",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "自贡",
+      "id": "145505085",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "泸州",
+      "id": "131896576",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "德阳",
+      "id": "3498072",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "德阳",
+      "id": "2597831",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "广元",
+      "id": "145464516",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "眉山",
+      "id": "3869897",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "达州",
+      "id": "145171382",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "雅安",
+      "id": "4574523",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "德州",
+      "id": "2600509",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "聊城",
+      "id": "3855706",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "滨州",
+      "id": "2598823",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "菏泽",
+      "id": "145436519",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "郑州",
+      "id": "119174",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "郑州",
+      "id": "145473822",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "洛阳",
+      "id": "145531788",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "鹤壁",
+      "id": "145307197",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "焦作",
+      "id": "1833501",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "三门峡",
+      "id": "1830971",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "南阳",
+      "id": "145230214",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "信阳",
+      "id": "133892852",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "信阳",
+      "id": "67816623",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "驻马店",
+      "id": "140040631",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "十堰",
+      "id": "83232739",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "宜昌",
+      "id": "143752624",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "宜昌",
+      "id": "145143024",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "襄阳",
+      "id": "70486",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "襄阳",
+      "id": "1510066",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "荆州",
+      "id": "4614687",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "随州",
+      "id": "145412546",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "长沙",
+      "id": "83539064",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "衡阳",
+      "id": "145231632",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "衡阳",
+      "id": "145338999",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "郴州",
+      "id": "2593576",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "郴州",
+      "id": "4588034",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "永州",
+      "id": "145339602",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "怀化",
+      "id": "98786881",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "广州",
+      "id": "5553375",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "广州",
+      "id": "5720024",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "深圳",
+      "id": "2783",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "深圳",
+      "id": "1835459",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "珠海",
+      "id": "65183869",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "湛江",
+      "id": "51593",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "惠州",
+      "id": "5713749",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "中山",
+      "id": "83356027",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "中山",
+      "id": "1661",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "潮州",
+      "id": "145412294",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "南宁",
+      "id": "145720465",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "南宁",
+      "id": "120422047",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "桂林",
+      "id": "141689",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "梧州",
+      "id": "143753902",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "崇左",
+      "id": "145440350",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "海口",
+      "id": "148588577",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "三亚",
+      "id": "145463071",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "儋州",
+      "id": "5714774",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "145569775",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "2472117",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "重庆",
+      "id": "2558611",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "成都",
+      "id": "148575711",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "攀枝花",
+      "id": "145212728",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "泸州",
+      "id": "145564149",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "德阳",
+      "id": "145479238",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "绵阳",
+      "id": "145607106",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "遂宁",
+      "id": "4591058",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "宜宾",
+      "id": "148601033",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "达州",
+      "id": "4591597",
+      "previous_status": "not_started"
+    },
+    {
+      "city": "雅安",
+      "id": "2688156",
+      "previous_status": "not_started"
+    }
+  ]
+}

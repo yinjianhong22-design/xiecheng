@@ -1,0 +1,26 @@
+{
+  "targets": {
+    "ctrip:5217": {
+      "count": 90,
+      "status": "no_more_visible",
+      "reason": "连续三轮未出现新正文，不代表已获取全部评论",
+      "city": "北京",
+      "spot_id": "5217",
+      "spot_name": "国家植物园(原北京植物园)",
+      "url": "https://you.ctrip.com/sight/beijing1/5217.html"
+    },
+    "ctrip:3008": {
+      "count": 0,
+      "status": "robots_unavailable",
+      "reason": "无法读取 robots.txt，停止自动采集；请确认平台规则",
+      "city": "勐腊",
+      "spot_id": "3008",
+      "spot_name": "",
+      "url": "https://you.ctrip.com/sight/mengla2210/3008.html"
+    }
+  },
+  "total": 7550,
+  "with_date": 7550,
+  "with_url": 7550,
+  "note": "链接可能为景区评论列表页而非单条永久链接；日期未知留空；不保证全量或研究有效性。"
+}

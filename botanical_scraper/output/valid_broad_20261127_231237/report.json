@@ -1,0 +1,39 @@
+{
+  "source": "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-植物园_老年-1795791718929",
+  "exported_at": "2026-11-27T23:12:37",
+  "口径": "只要沾边即算有效；日期是否早于笔记、园区归属是否明确，均不作排除条件",
+  "batch2": {
+    "input_rows": 2451,
+    "blank_removed": 29,
+    "duplicate_removed": 0,
+    "spam_removed": 1,
+    "clean_rows": 2421,
+    "valid_broad": 70,
+    "by_tier": {
+      "沾边_正文命中": 15,
+      "沾边_所属笔记为老年主题": 55
+    },
+    "by_spot": {
+      "成都植物园": 32,
+      "待核实": 36,
+      "国家植物园(原北京植物园)": 2
+    }
+  },
+  "merged": {
+    "previous_valid": 2976,
+    "new_valid_added": 70,
+    "total_valid": 3046
+  },
+  "files": {
+    "comments_valid_broad.csv": "70 条，本批沾边有效，五字段",
+    "comments_valid_broad_audit.csv": "含命中词与判定依据",
+    "merged_valid_all.csv": "3046 条，合并全部有效数据，五字段"
+  },
+  "caveats": [
+    "评论正文与原文件一字未改。",
+    "日期按原值规范化为YYYY-MM-DD；未因日期异常排除任何记录，也未猜测缺失年份。",
+    "园区归属未明示者标记“待核实”，仍予保留。",
+    "“所属笔记为老年主题”类含寒暄评论，语义价值低于正文命中类。",
+    "url为笔记/景区链接，非单条评论永久链接；未导出作者昵称。"
+  ]
+}

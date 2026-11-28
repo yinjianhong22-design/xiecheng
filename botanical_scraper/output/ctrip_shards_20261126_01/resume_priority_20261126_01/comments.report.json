@@ -1,0 +1,17 @@
+{
+  "targets": {
+    "ctrip:3200": {
+      "count": 2930,
+      "status": "no_more_visible",
+      "reason": "连续三轮未出现新正文，不代表已获取全部评论",
+      "city": "万宁",
+      "spot_id": "3200",
+      "spot_name": "兴隆热带植物园",
+      "url": "https://you.ctrip.com/sight/wanning846/3200.html"
+    }
+  },
+  "total": 23029,
+  "with_date": 23029,
+  "with_url": 23029,
+  "note": "链接可能为景区评论列表页而非单条永久链接；日期未知留空；不保证全量或研究有效性。"
+}

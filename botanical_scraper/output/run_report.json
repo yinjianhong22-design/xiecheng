@@ -1,0 +1,14 @@
+{
+  "spot_name": "厦门园林植物园",
+  "platforms": {
+    "ctrip": {
+      "count": 20,
+      "status": "max_reached",
+      "reason": "达到本次采集上限"
+    }
+  },
+  "total": 20,
+  "with_date": 20,
+  "with_url": 20,
+  "note": "链接可能为景区评论列表页，而非单条永久链接；日期未知时留空；无新增不代表采集全量。"
+}

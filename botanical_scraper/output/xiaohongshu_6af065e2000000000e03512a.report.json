@@ -1,0 +1,13 @@
+{
+  "note_id": "6af065e2000000000e03512a",
+  "displayed_total": 1124,
+  "exported_rows": 201,
+  "status": "partial_no_new_visible",
+  "note": "仅当前页面已加载评论及回复；未出现结束标记，不能认为1124条全量。日期无年份时留空，图片表情未转写。景区名根据任务上下文标注，笔记标题仅称中科院植物园。",
+  "sha256": "9ca40a0ed068c5bb0319d9a6d1c8827ca833d040700bb1ae45fed875429fa00f",
+  "keyword_candidates": 0,
+  "with_date": 0,
+  "share_token_saved": false,
+  "identical_text_rows": 4,
+  "deduplication": "按页面评论标识去重；不同评论标识的相同短回复保留"
+}

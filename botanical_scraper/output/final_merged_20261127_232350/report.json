@@ -1,0 +1,26 @@
+{
+  "exported_at": "2026-11-27T23:23:50",
+  "口径": "最终合并；回复类评论在content前补【父评论】原文，便于单独解读；原文件与评论正文本身未改",
+  "counts": {
+    "total": 3014,
+    "by_platform": {
+      "ctrip": 2936,
+      "xiaohongshu": 78
+    },
+    "reply_rows_enriched": 24,
+    "source_reply_pairs_found": 1696
+  },
+  "files": {
+    "final_merged.csv": "3014 条，最终版（回复已带父评论内容），五字段",
+    "final_merged_plain.csv": "3014 条，原文不变版（content未加父评论），五字段",
+    "final_merged_audit.csv": "含 original_content / parent_content / enriched 三列"
+  },
+  "caveats": [
+    "final_merged.csv 的 content 列对回复做了“【父评论】…【本条】…”拼接，其余行不变。",
+    "final_merged_plain.csv 保持原文，两份行数一致，可一一对应。",
+    "日期按原值规范化保留，未因日期异常排除记录。",
+    "园区归属未明示者仍标记“待核实”。",
+    "url 为笔记/景区链接，非单条评论永久链接；未导出作者昵称与分享令牌。",
+    "本文件已含全部历史数据，不可与任何旧 CSV 相加。"
+  ]
+}

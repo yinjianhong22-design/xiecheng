@@ -1,0 +1,21 @@
+{
+  "status": "finished",
+  "gardens": {
+    "北京|北京|国家植物园": {
+      "status": "already_saved",
+      "reason": "名称或明确别名已有评论，不重复采集"
+    },
+    "北京|北京|北京药用植物园": {
+      "status": "unresolved",
+      "name": "北京药用植物园",
+      "city": "北京",
+      "reason": "未找到名称及城市都核实通过的详情页，不代表不存在"
+    }
+  },
+  "spots": {},
+  "baseline_count": 22230,
+  "reason": "",
+  "raw_count": 22230,
+  "keyword_count": 2632,
+  "updated_at": "2026-11-27 02:03:45"
+}

@@ -1,0 +1,28 @@
+{
+  "ctrip": {
+    "date": "2026-11-27",
+    "daily_count": 5580,
+    "status": "running",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:107383": {
+    "date": "2026-11-27",
+    "city": "",
+    "spot_id": "107383",
+    "spot_name": "上海辰山植物园",
+    "url": "https://you.ctrip.com/sight/shanghai2/107383.html",
+    "collected": 2901,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  },
+  "ctrip:148886229": {
+    "date": "2026-11-27",
+    "city": "",
+    "spot_id": "148886229",
+    "spot_name": "上海温室花园",
+    "url": "https://you.ctrip.com/sight/shanghai2/148886229.html",
+    "collected": 2679,
+    "status": "no_more_visible",
+    "reason": "连续三轮未出现新正文，不代表已获取全部评论"
+  }
+}

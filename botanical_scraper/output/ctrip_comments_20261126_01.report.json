@@ -1,0 +1,666 @@
+{
+  "targets": {
+    "ctrip:25434": {
+      "count": 839,
+      "status": "no_more_visible",
+      "reason": "连续三轮未出现新正文，不代表已获取全部评论",
+      "city": "杭州",
+      "spot_id": "25434",
+      "spot_name": "杭州植物园",
+      "url": "https://you.ctrip.com/sight/hangzhou14/25434.html"
+    },
+    "ctrip:50963": {
+      "count": 1161,
+      "status": "max_reached",
+      "reason": "达到本次采集上限",
+      "city": "武汉",
+      "spot_id": "50963",
+      "spot_name": "武汉植物园",
+      "url": "https://you.ctrip.com/sight/wuhan145/50963.html"
+    },
+    "ctrip:112098": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145446172": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:140855846": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4674673": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:5164": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4629895": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2027696": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:113475": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1993109": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4350377": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1677060": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145173373": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:123816": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:123722": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2616201": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145395337": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4616171": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:125707780": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:143747797": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:123487": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1988063": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145437298": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:3143955": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:133838855": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145583482": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:69532782": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145234233": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4598203": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:152843676": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4593978": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:133548442": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:149271317": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2620638": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2506110": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2609696": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:151282194": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:144106211": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1708511": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145489942": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:124252285": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:124734": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4596746": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4596736": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1834284": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:144734": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2678680": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145163069": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4592528": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1836767": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4568546": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4569849": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:134745": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:9272": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2549483": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:143757655": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:17737": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4592469": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1834816": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:3448194": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:148710181": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:150423807": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:7880": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4580095": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:18245": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:133824": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2530149": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145389641": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:5707440": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:149987414": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4636173": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:67628707": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:3144288": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4637606": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145256014": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145639467": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145646874": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4643140": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:149645524": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4636390": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:3500193": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4621722": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145303644": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4621783": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2615166": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145482152": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145439784": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145132243": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2472264": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1482476": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145466148": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4664420": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:144150289": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4615097": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:150231563": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:3140294": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:118391156": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:150305192": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4581574": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:143733553": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:136644663": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:143732004": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:148715526": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:148798940": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4586802": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4591457": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:152837669": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2565008": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145502366": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145568643": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145500026": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:131917670": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:8625": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:136042244": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145143715": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:130887086": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2626692": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2655930": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:133533181": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2629424": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145257098": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2630313": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:49073": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145311100": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:1512869": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:4571782": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:145274489": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2857209": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    },
+    "ctrip:2289": {
+      "count": 0,
+      "status": "daily_limit",
+      "reason": "达到平台当日新增评论上限"
+    }
+  },
+  "total": 2000,
+  "with_date": 2000,
+  "with_url": 2000,
+  "note": "链接可能为景区评论列表页而非单条永久链接；日期未知留空；不保证全量或研究有效性。"
+}

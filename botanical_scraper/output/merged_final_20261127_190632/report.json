@@ -1,0 +1,136 @@
+{
+  "snapshot_at": "2026-11-27T19:06:31",
+  "scope": "携程上海采集最新已落盘CSV + 此前携程累计基线 + 用户提供的9篇小红书笔记评论；未纳入更早两份小红书导出",
+  "snapshot_final_for_now": true,
+  "counts": {
+    "raw_total": 29394,
+    "keyword_candidates": 2981,
+    "raw_by_platform": {
+      "ctrip": 27928,
+      "xiaohongshu": 1466
+    },
+    "candidates_by_platform": {
+      "ctrip": 2939,
+      "xiaohongshu": 42
+    },
+    "baseline_rows_found_in_shanghai_file": 23029,
+    "baseline_rows_added_from_pipeline": 0,
+    "shanghai_raw_rows": 27928,
+    "xhs_input_rows": 1829,
+    "xhs_blank_rows_excluded": 22,
+    "xhs_duplicate_ids_excluded": 0,
+    "xhs_same_text_duplicates_excluded": 341,
+    "xhs_keyword_candidates_before_text_dedup": 42,
+    "xhs_priority_content_reviewed": 16,
+    "xhs_dates_before_note_nonblank": 508,
+    "keyword_gap_to_3000": 19
+  },
+  "ctrip_by_garden_top20": [
+    [
+      "厦门园林植物园",
+      2943
+    ],
+    [
+      "兴隆热带植物园",
+      2930
+    ],
+    [
+      "太原植物园",
+      2911
+    ],
+    [
+      "上海辰山植物园",
+      2901
+    ],
+    [
+      "上海温室花园",
+      1998
+    ],
+    [
+      "武汉植物园",
+      1987
+    ],
+    [
+      "沈阳植物园",
+      1726
+    ],
+    [
+      "海南热带野生动植物园",
+      1451
+    ],
+    [
+      "隋唐城遗址植物园",
+      1262
+    ],
+    [
+      "中国科学院华南国家植物园",
+      1007
+    ],
+    [
+      "杭州植物园",
+      839
+    ],
+    [
+      "成都植物园",
+      712
+    ],
+    [
+      "中国科学院西双版纳热带植物园",
+      693
+    ],
+    [
+      "宁波植物园",
+      581
+    ],
+    [
+      "正佳雨林生态植物园",
+      519
+    ],
+    [
+      "重庆南山植物园",
+      386
+    ],
+    [
+      "海花岛珍奇特色植物园",
+      311
+    ],
+    [
+      "仙湖植物园",
+      267
+    ],
+    [
+      "石家庄植物园",
+      229
+    ],
+    [
+      "临沂动植物园",
+      219
+    ]
+  ],
+  "source_snapshots": {
+    "D:\\coding\\test 12\\botanical_scraper\\output\\shanghai_direct_20261127_01\\comments.csv": {
+      "sha256": "e03af128d6b635b1a559c7c5074b9eb8f052b37beb7694c88a1a885064d27d28",
+      "bytes": 6947270
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\garden_pipeline_20261127_01\\comments.csv": {
+      "sha256": "1b2ebb053feac33a99a3c2f2961d3752ae5abb08f19084e7ececff21b39d56c0",
+      "bytes": 5873936
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\笔记.csv": {
+      "sha256": "e8c54340f1ffa5bdd29e5198e6699645d6b581ba0499cc176da2eac947b2b59a",
+      "bytes": 10973
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\评论.csv": {
+      "sha256": "92046f19c9724c4303557dca962a1b7738f78f4f6bde658cafcdd070553d2742",
+      "bytes": 364456
+    }
+  },
+  "notes": [
+    "关键词候选不是已审核最终有效数据。",
+    "小红书优先16条仅确认内容相关，未确认真实体验或商业独立性；园区归属依据笔记标题和正文。",
+    "日期按原值规范化为YYYY-MM-DD；早于笔记日期的记录另列，不用于时间分析直至核实。",
+    "按平台、园区名称、完整正文去重；不同评论ID的相同正文会被折叠。",
+    "仅导出五字段；url为笔记/景区链接，不是单条评论永久链接。",
+    "本文件已含旧基线，不可与旧文件相加。"
+  ]
+}

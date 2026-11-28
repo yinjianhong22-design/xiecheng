@@ -1,0 +1,143 @@
+{
+  "started_at": "2026-11-26 12:44:33",
+  "status": "stopped",
+  "requests": 43,
+  "cities": {
+    "雅安": {
+      "status": "candidates_found",
+      "pages": 2,
+      "candidates": 2,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "巴中": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "资阳": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "阿坝藏族羌族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "甘孜藏族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "凉山彝族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "贵阳": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "六盘水": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "遵义": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "安顺": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "毕节": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "铜仁": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "黔西南布依族苗族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "黔东南苗族侗族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "黔南布依族苗族自治州": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "昆明": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "曲靖": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "玉溪": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "保山": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "昭通": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "丽江": {
+      "status": "no_matching_candidates",
+      "pages": 2,
+      "candidates": 0,
+      "reason": "仅为搜索候选，未访问携程核验；不是完整景区列表"
+    },
+    "普洱": {
+      "status": "http_error",
+      "pages": 0,
+      "candidates": 0,
+      "reason": "搜索页 HTTP 400，停止本次运行"
+    }
+  },
+  "note": "仅搜索候选；移动版转桌面地址未验证，不能直接视作正确园区或可抓取评论。",
+  "finished_at": "2026-11-26 12:58:50",
+  "observed_city_url_pairs": 2,
+  "total_saved": 2
+}

@@ -1,0 +1,67 @@
+{
+  "snapshot_at": "2026-11-27T22:01:03",
+  "scope": "携程全部已落盘数据（含基线、上海辰山、上海温室花园）+ 用户提供的9篇小红书笔记评论；未纳入更早两份小红书导出",
+  "counts": {
+    "raw_total": 30075,
+    "keyword_candidates": 3009,
+    "raw_by_platform": {
+      "ctrip": 28609,
+      "xiaohongshu": 1466
+    },
+    "candidates_by_platform": {
+      "ctrip": 2967,
+      "xiaohongshu": 42
+    },
+    "raw_by_garden": {
+      "其他园区": 23029,
+      "上海辰山植物园": 3596,
+      "上海温室花园": 2679,
+      "中国科学院西双版纳热带植物园": 547,
+      "国家植物园(原北京植物园)": 128,
+      "厦门园林植物园": 96
+    },
+    "candidates_by_garden": {
+      "其他园区": 2729,
+      "上海辰山植物园": 142,
+      "上海温室花园": 97,
+      "中国科学院西双版纳热带植物园": 39,
+      "国家植物园(原北京植物园)": 1,
+      "厦门园林植物园": 1
+    },
+    "baseline_rows_added_from_pipeline": 0,
+    "xhs_input_rows": 1829,
+    "xhs_blank_rows_excluded": 22,
+    "xhs_duplicate_ids_excluded": 0,
+    "xhs_same_text_duplicates_excluded": 341,
+    "xhs_priority_content_reviewed": 16,
+    "xhs_dates_before_note_nonblank": 508,
+    "keyword_over_target_3000": 9
+  },
+  "source_snapshots": {
+    "D:\\coding\\test 12\\botanical_scraper\\output\\shanghai_direct_20261127_01\\comments.csv": {
+      "sha256": "75f3a69104b08f0b742267d6c450e9b83a665419f6fc5c974f9d4b1556731ddd",
+      "bytes": 7040422
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\garden_pipeline_20261127_01\\comments.csv": {
+      "sha256": "1b2ebb053feac33a99a3c2f2961d3752ae5abb08f19084e7ececff21b39d56c0",
+      "bytes": 5873936
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\笔记.csv": {
+      "sha256": "e8c54340f1ffa5bdd29e5198e6699645d6b581ba0499cc176da2eac947b2b59a",
+      "bytes": 10973
+    },
+    "D:\\coding\\test 12\\botanical_scraper\\output\\xhs-zzz-1795755958545\\评论.csv": {
+      "sha256": "92046f19c9724c4303557dca962a1b7738f78f4f6bde658cafcdd070553d2742",
+      "bytes": 364456
+    }
+  },
+  "notes": [
+    "关键词候选不是已审核最终有效数据，目标3000条仅在候选口径达到。",
+    "小红书优先16条仅确认内容相关，未确认真实体验或商业独立性；园区归属依据笔记标题和正文。",
+    "日期按原值规范化为YYYY-MM-DD；早于笔记日期的记录另列date_issues.json，不用于时间分析直至核实。",
+    "按平台、园区名称、完整正文去重；不同评论ID的相同正文会被折叠。",
+    "仅导出五字段；url为笔记/景区链接，不是单条评论永久链接。",
+    "上海辰山、温室花园均以“无更多可见正文”结束，不等于已抓全评论量。",
+    "本文件已含旧基线，不可与旧文件相加。"
+  ]
+}
